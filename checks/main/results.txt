@@ -1,0 +1,54 @@
+plane, r=2, n<=6: largest mean extra prefix length 98/31
+plane, r=3, n<=4: largest mean extra prefix length 17/5
+surface, r=2, n<=5: largest mean extra prefix length 3
+cubic, r=2, n<=5: largest mean extra prefix length 3
+Passed 240 mixed dimensions, 1110 flag prefixes, 510 curve tests.
+Compared greedy, exact packing and discrepancy for 33730 words.
+Plane mixed Hilbert polynomial checked at 36 pairs.
+Flag inequalities and total ranks checked on 957 coordinates.
+r = n = 2, projection minima for i = 1,2,3,4
+split: GF(16) lower = [1, 3, 5, 8], polynomial upper = [1, 3, 5, 8]
+  binary witnesses [[[0, 0, 0, 1]], [[0, 1, 0, 0], [0, 0, 0, 1]], [[0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]], [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]]
+  RREF spaces [4369, 70161, 4369, 1] over GF(16) and [15, 35, 15, 1] over GF(2)
+  certified function-field values [1, 3, 5, 8]
+conic: GF(16) lower = [2, 4, 6, 9], polynomial upper = [3, 5, 6, 9]
+  binary witnesses [[[1, 0, 0, 0]], [[1, 0, 0, 0], [0, 1, 1, 0]], [[1, 0, 0, 0], [0, 1, 1, 0], [0, 0, 0, 1]], [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]]
+  RREF spaces [4369, 70161, 4369, 1] over GF(16) and [15, 35, 15, 1] over GF(2)
+  i=1, lift ranks for every specialized minimizer: {4: 1}
+  i=2, lift ranks for every specialized minimizer: {3: 1}
+  certified function-field values [3, 5, 6, 9]
+plane: GF(16) lower = [2, 4, 6, 9], polynomial upper = [3, 5, 6, 9]
+  binary witnesses [[[1, 0, 0, 0]], [[1, 0, 0, 0], [0, 1, 1, 0]], [[1, 0, 0, 0], [0, 1, 1, 0], [0, 0, 0, 1]], [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]]
+  RREF spaces [4369, 70161, 4369, 1] over GF(16) and [15, 35, 15, 1] over GF(2)
+  i=1, lift ranks for every specialized minimizer: {4: 1}
+  i=2, lift ranks for every specialized minimizer: {3: 1}
+  certified function-field values [3, 5, 6, 9]
+conic prefix n=i=2, p=2: 5
+conic, p=2, r=2, u=0..8, j=0..3: 36 ranks passed
+cusp, p=2, r=2, u=0..8, j=0..3: 36 ranks passed
+ref-param, p=2, r=2, u=0..8, j=0..3: 36 ranks passed
+ref-weierstrass, p=2, r=2, u=0..8, j=0..3: 36 ranks passed
+conic, p=2, r=3, u=0..5, j=0..3: 24 ranks passed
+node-char2, p=2, r=2, u=0..8, j=0..3: 36 ranks passed
+elliptic-char2, p=2, r=2, u=0..8, j=0..3: 36 ranks passed
+conic prefix n=i=2, p=3: 6
+conic, p=3, r=2, u=0..6, j=0..3: 28 ranks passed
+cusp, p=3, r=2, u=0..6, j=0..3: 28 ranks passed
+ref-param, p=3, r=2, u=0..6, j=0..3: 28 ranks passed
+ref-weierstrass, p=3, r=2, u=0..6, j=0..3: 28 ranks passed
+conic, p=3, r=3, u=0..4, j=0..3: 20 ranks passed
+conic prefix n=i=2, p=5: 6
+conic, p=5, r=2, u=0..6, j=0..3: 28 ranks passed
+cusp, p=5, r=2, u=0..6, j=0..3: 28 ranks passed
+ref-param, p=5, r=2, u=0..6, j=0..3: 28 ranks passed
+ref-weierstrass, p=5, r=2, u=0..6, j=0..3: 28 ranks passed
+conic, p=5, r=3, u=0..4, j=0..3: 20 ranks passed
+conic prefix n=i=2, p=32003: 6
+conic, p=32003, r=2, u=0..6, j=0..3: 28 ranks passed
+cusp, p=32003, r=2, u=0..6, j=0..3: 28 ranks passed
+ref-param, p=32003, r=2, u=0..6, j=0..3: 28 ranks passed
+ref-weierstrass, p=32003, r=2, u=0..6, j=0..3: 28 ranks passed
+conic, p=32003, r=3, u=0..4, j=0..3: 20 ranks passed
+Passed 636 low-twist ranks and 4 conic prefix checks.
+Full-rank coefficients checked by interpolation in dimensions 1..12.
+Checked 2550 ordered coordinate costs in dimensions 1..5.

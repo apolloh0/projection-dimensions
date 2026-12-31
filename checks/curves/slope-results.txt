@@ -1,0 +1,10 @@
+Exact minima verified at 101508 ranks in the two presentations.
+Checked 87 sparse boundary examples, b = 0 through 4.
+Line with slopes 0,1. Half-rank deficit divided by sqrt(n).
+n=   6, scaled deficit -0.0255155
+n=   7, scaled deficit 0.0354342
+n=  32, scaled deficit 0.2190615
+n= 128, scaled deficit 0.3097755
+n= 512, scaled deficit 0.3545534
+n=2048, scaled deficit 0.3767965
+Predicted limit 0.3989423.

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite this software and the paper whose calculations you use. Include the archived release DOI when available."
+title: "Finite calculations for projection dimensions of tensor powers and the refined slope theorem"
+type: software
+license: "Apache-2.0"
+repository-code: "https://github.com/apolloh0/projection-dimensions"
+abstract: >-
+  Eight standard-library Python programs check finite examples of projection
+  dimensions of tensor powers, mixed Hilbert estimates, and the refined slope
+  theorem on curves. The package includes expected outputs and a verifier.
+  The code is licensed under Apache-2.0 and the accompanying text and figures
+  under CC BY 4.0.
+authors:
+  - family-names: "Huang"
+    given-names: "Apollo"
+    orcid: "https://orcid.org/0009-0005-3161-8756"
+    email: "apollo@gradprop.org"
+version: "1.0.0"
+keywords:
+  - tensor powers
+  - algebraic geometry
+  - rank weights
+  - vector bundles

@@ -1,0 +1,8 @@
+plane: 126 prefixes, dual improves the word bound at 25
+constants: 126 prefixes, dual improves the word bound at 32
+finite: 126 prefixes, dual improves the word bound at 120
+GF(4), n=2: 85 rows and 85 kernel lines, minima 1, 5
+GF(4), n=3: 21845 rows and 21845 kernel lines, minima 1, 13
+Biased binomial costs: 78624 ordered entries
+Reflection with ties and q=0: 16397 equalities
+Balanced monomial spaces and normalized costs: 7176 ranks

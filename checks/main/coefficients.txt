@@ -1,0 +1,2 @@
+Equation (B.2) matched 936 signed Euler values, including 113 negative values.
+Ranks 0..3, lengths 0..7, nine Schur shapes. Rank zero and length zero included.
