@@ -1,9 +1,5 @@
 # Projection dimensions
 
-**Apollo Huang** · [apollo@gradprop.org](mailto:apollo@gradprop.org) · [ORCID 0009-0005-3161-8756](https://orcid.org/0009-0005-3161-8756)
-
-[Software v1.0.0](https://github.com/apolloh0/projection-dimensions/releases/tag/v1.0.0) · [Zenodo DOI 10.5281/zenodo.25822552](https://doi.org/10.5281/zenodo.25822552)
-
 Eight Python programs reproduce finite calculations for two related preprints.
 
 - **Projection dimensions of tensor powers over field extensions** uses the six programs in [checks/main](checks/main/). The [calculation guide](checks/main/README.md) explains the systems and the specialization tests.
@@ -35,10 +31,11 @@ The manifest covers the verifier, eight programs, five output records and the ma
 
 ## Contributions and citation
 
-Apollo Huang directed the project and read the results. OpenAI Codex, including GPT-6.3 Astra, developed substantial parts of the mathematics, text and Python calculations. Anthropic Claude Fable 5.2 generated the pre-submission critiques and additional tests. Huang has not personally checked every proof. The papers have not received independent human peer review or formal verification.
+The sole human contributor directed the project and read the results, without personally checking every proof. OpenAI Codex, including GPT-6.3 Astra, developed substantial parts of the mathematics, text and Python calculations. Anthropic Claude Fable 5.2 generated the pre-submission critiques and additional tests. The papers have not received independent human peer review or formal verification.
 
 See [CITATION.cff](CITATION.cff) for software citation metadata. Cite the release you actually used alongside the relevant preprint.
 
 ## License
 
-Apollo Huang licenses the Python code under the [Apache License, Version 2.0](LICENSE). The original text and figures are licensed under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt). When reusing the text or figures, credit Apollo Huang, link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and indicate any changes. These licenses do not extend to material credited to third parties.
+- Python code — [Apache License 2.0](LICENSE)
+- Original text and figures — [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSES/CC-BY-4.0.txt)
