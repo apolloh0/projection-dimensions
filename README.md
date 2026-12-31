@@ -2,6 +2,8 @@
 
 **Apollo Huang** · [apollo@gradprop.org](mailto:apollo@gradprop.org) · [ORCID 0009-0005-3161-8756](https://orcid.org/0009-0005-3161-8756)
 
+[Software v1.0.0](https://github.com/apolloh0/projection-dimensions/releases/tag/v1.0.0) · [Zenodo DOI 10.5281/zenodo.25822552](https://doi.org/10.5281/zenodo.25822552)
+
 Eight Python programs reproduce finite calculations for two related preprints.
 
 - **Projection dimensions of tensor powers over field extensions** uses the six programs in [checks/main](checks/main/). The [calculation guide](checks/main/README.md) explains the systems and the specialization tests.
