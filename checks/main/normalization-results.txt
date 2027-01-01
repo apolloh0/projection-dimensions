@@ -1,0 +1,9 @@
+PASS tensor exponents and sorted sums for n = 1..13, 16382 ranks
+PASS F_2(t), n = 1, matrices by rank [6, 1], minima (Y, X) [(1, 1), (4, 5)]
+PASS F_2(t), n = 2, matrices by rank [156, 806, 156, 1], minima (Y, X) [(1, 1), (4, 5), (7, 9), (13, 16)]
+PASS F_3(t), n = 1, matrices by rank [7, 1], minima (Y, X) [(1, 1), (4, 5)]
+PASS F_3(t), n = 2, matrices by rank [259, 1591, 259, 1], minima (Y, X) [(1, 1), (4, 5), (7, 9), (13, 16)]
+PASS F_5(t), n = 1, matrices by rank [9, 1], minima (Y, X) [(1, 1), (4, 5)]
+PASS F_5(t), n = 2, matrices by rank [585, 4745, 585, 1], minima (Y, X) [(1, 1), (4, 5), (7, 9), (13, 16)]
+PASS 9170 exact quotient tests over rational function fields
+PASS n = i = 1, projection to e1 has loss 1 but the minima differ by 0

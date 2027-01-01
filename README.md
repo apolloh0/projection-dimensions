@@ -1,17 +1,17 @@
 # Projection dimensions
 
-Eight Python programs reproduce finite calculations for two related preprints.
+Nine Python programs reproduce finite calculations for two related preprints.
 
-- **Projection dimensions of tensor powers over field extensions** uses the six programs in [checks/main](checks/main/). The [calculation guide](checks/main/README.md) explains the systems and the specialization tests.
-- **Projection dimensions on curves and the refined slope theorem** uses the two programs in [checks/curves](checks/curves/) for the examples and rank thresholds in Section 5.
+- [**Projection dimensions of tensor powers over field extensions**](https://hexagonmath.org/2612.12989) uses the seven programs in [checks/main](checks/main/). The [calculation guide](checks/main/README.md) explains the systems, the specialization tests and the normalization calculation added for the revision.
+- [**Projection dimensions on curves and the refined slope theorem**](https://hexagonmath.org/2701.00026v1) uses the two programs in [checks/curves](checks/curves/) for the examples and rank thresholds in Section 5.
 
-## Reproduce the eight calculations
+## Reproduce the nine calculations
 
 From the repository root, use Python 3.10 or newer with assertions enabled.
 
     python3 -I -B verify.py
 
-The verifier checks its own file and the calculation files against SHA256SUMS. It launches each of the eight programs separately, compares standard output with the five saved records and reports the first difference. It normalizes Windows line endings. No network access or third-party Python modules are required. For an integrity check alone, run this instead.
+The verifier checks its own file and the calculation files against SHA256SUMS. It launches each of the nine programs separately, compares standard output with the six saved records and reports the first difference. It normalizes Windows line endings. No network access or third-party Python modules are required. For an integrity check alone, run this instead.
 
     python3 -I -B verify.py --hashes-only
 
@@ -20,6 +20,7 @@ The verifier checks its own file and the calculation files against SHA256SUMS. I
 | check_mixed, check_projections, check_low_twists, check_sharpness | [Combined output](checks/main/results.txt) | Mixed dimensions, flags, specializations, small twists and sharp examples |
 | check_complements | [Complements](checks/main/complements.txt) | Discarded directions, finite fields and split families |
 | check_coefficients | [Coefficients](checks/main/coefficients.txt) | Signed Euler values in (B.2) |
+| check_normalization | [Normalization](checks/main/normalization-results.txt) | Exact loss on the cuspidal cubic, including non-coordinate quotients |
 | check_refined_slopes | [Sparse family](checks/curves/refined-checks.txt) | Exponent counts, rank cutoffs and a cubic example |
 | check_slope_examples | [Slope examples](checks/curves/slope-results.txt) | Coordinate minima and an illustration of the half-rank limit |
 
@@ -27,7 +28,7 @@ The [main calculation guide](checks/main/README.md) explains the test systems, s
 
 ## Verification scope
 
-The manifest covers the verifier, eight programs, five output records and the main calculation guide. The repository description and citation metadata can be updated separately. Python 3.12.14 was used to check this distribution. Successful execution reproduces finite computations. The general mathematical statements require proofs.
+The manifest covers the verifier, nine programs, six output records and the main calculation guide. The repository description and citation metadata can be updated separately. Python 3.12.14 was used to check this distribution. Successful execution reproduces finite computations. The general mathematical statements require proofs.
 
 ## Contributions and citation
 

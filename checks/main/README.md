@@ -10,8 +10,9 @@ Python 3.10 or later suffices. Use ordinary Python with assertions enabled. The 
     python3 -I -B check_sharpness.py
     python3 -I -B check_complements.py
     python3 -I -B check_coefficients.py
+    python3 -I -B check_normalization.py
 
-Compare the first four outputs, concatenated in this order, with results.txt. Compare the fifth with complements.txt and the sixth with coefficients.txt. The scripts do not import each other. Run them with assertions enabled. An exit status of zero means that the executed assertions passed.
+Compare the first four outputs, concatenated in this order, with results.txt. Compare the fifth with complements.txt, the sixth with coefficients.txt and the seventh with normalization-results.txt. The scripts do not import each other. Run them with assertions enabled. An exit status of zero means that the executed assertions passed.
 
 ### Mixed checks
 
@@ -88,4 +89,10 @@ $$
 $$
 Indeed the tensor power has rank $s^t$ and degree $t s^{t-1}$ on the line. The degree is zero at $t=0$. If $s=0$ only $u=v$ can contribute. The program also checks $u<v$. In all, 936 signed values are compared, of which 113 are negative.
 
-Finite tests do not establish the tail estimates, the asymptotic cutoffs, the geometric lifting argument or the functor-category comparison.
+### Normalization of the cuspidal cubic
+
+The seventh program checks Section 5.4 of the revised main paper. For the tensor system with columns $e_1,e_2,te_1,t^3e_1$, it compares the minima of the projected section dimensions on the cubic and its normalization. The predicted difference is $i-1$ at rank $i$. The two minima allow separate choices of quotient. A fixed quotient can give a different difference even at rank one.
+
+The program enumerates monomial exponents and compares sorted sums for all 16,382 ranks across tensor lengths 1 through 13. It also computes the images of 9,170 quotient matrices by exact elimination over rational function fields in characteristics 2, 3 and 5 at lengths 1 and 2. The free entries in reduced row echelon form range over the prime field together with $t$, $1/t$ and $1/(t-1)$. This is a finite sample of the possible rational functions. See the [recorded results](normalization-results.txt).
+
+Finite tests do not establish the general normalization formula, the tail estimates, the asymptotic cutoffs, the geometric lifting argument or the functor-category comparison.

@@ -5,9 +5,11 @@ type: software
 license: "Apache-2.0"
 repository-code: "https://github.com/apolloh0/projection-dimensions"
 abstract: >-
-  Eight standard-library Python programs check finite examples of projection
+  Nine standard-library Python programs check finite examples of projection
   dimensions of tensor powers, mixed Hilbert estimates, and the refined slope
-  theorem on curves. The package includes expected outputs and a verifier.
+  theorem on curves. This version adds an exact calculation of the difference
+  between projection minima on a cuspidal cubic and its normalization.
+  The package includes expected outputs and a verifier.
   The code is licensed under Apache-2.0 and the accompanying text and figures
   under CC BY 4.0.
 authors:
@@ -15,7 +17,7 @@ authors:
     given-names: "Apollo"
     orcid: "https://orcid.org/0009-0005-3161-8756"
     email: "apollo@gradprop.org"
-version: "1.0.0"
+version: "1.1.0"
 keywords:
   - tensor powers
   - algebraic geometry
