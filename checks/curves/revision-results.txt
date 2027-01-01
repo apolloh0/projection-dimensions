@@ -1,0 +1,10 @@
+At s=0, c^3=0: rank of 28 symmetric products in 21 coordinates = 21.
+Independent products (1-based indices): 11 12 13 14 15 16 17 22 23 26 27 33 37 44 45 46 47 56 57 67 77
+Projected product dimensions agree through n=12. This tests one map, not optimality.
+Full tensor ranks at c=0 for n=1..6: [7, 28, 84, 224, 560, 1344]
+n=2, c=0. Specialized ranks for 40 F_3 kernel lines: [(21, 1), (22, 3), (23, 9), (24, 27)]
+Unique rank-21 kernel in that scan: (0, 1, 2, 0)
+Distinct support counts checked: 7304
+Comparisons of the proposed bound with the sparse formula at n>=N: 63
+Nonreduced fibre. Proper subspaces containing a unit with strict growth: 50
+Four frame choices. Repetition has rank 2, all 14 mixed words have rank 4.

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-"""Check the calculation files and reproduce the nine finite calculations.
+"""Check the calculation files and reproduce the ten finite calculations.
 
 Use Python 3.10 or later. No external packages or network access are required.
 Use --hashes-only to skip execution of the calculation programs.
@@ -20,6 +20,7 @@ CHECKS = (
     ("checks/main", "normalization-results.txt", ("check_normalization",)),
     ("checks/curves", "refined-checks.txt", ("check_refined_slopes",)),
     ("checks/curves", "slope-results.txt", ("check_slope_examples",)),
+    ("checks/curves", "revision-results.txt", ("check_curve_revision",)),
 )
 
 
